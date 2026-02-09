@@ -1,0 +1,53 @@
+
+
+
+*{
+    color: var(--fontcolor);
+    font-family: Arial, Helvetica, sans-serif;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+body{
+    font-family: monospace;
+    background: var(--bg);
+}
+ul{
+    font-family: Helvetica,Arial, sans-serif;
+}
+
+li{
+    list-style: circle;
+    
+}
+
+.list{
+        list-style: square;
+    }
+
+
+.light-theme{
+    --fontcolor: black;
+    --bg: green;
+    --btnFontcolor: white;
+    --btnBg: black; 
+}
+
+.dark-theme{
+    --fontcolor: green;
+    --bg: black;   
+    --btnFontcolor:black;
+    --btnBg:white;
+}
+
+.btn{
+    position: absolute;
+    top:20px;
+    left: 250px;
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    border: none;
+    color: var(--btnFontcolor);
+    background-color: var(--btnBg);
+}
+.btn:focus{ outline-style: none;}
